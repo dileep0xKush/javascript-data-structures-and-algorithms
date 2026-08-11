@@ -13,3 +13,23 @@ if(input === newArr){
 } else {
     console.log("The string is not a palindrome");
 }
+
+
+// tow nd way 
+
+// tow pointer approach
+
+function isPalindrome(s) {
+  let left = 0;
+  let right = s.length - 1;
+
+  while (left < right) {
+    if (s[left] !== s[right]) return false;
+    left++;
+    right--;
+  }
+
+  return true;
+}
+
+console.log(isPalindrome("madam")); // true
